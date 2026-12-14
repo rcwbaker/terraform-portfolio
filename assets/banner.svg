@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="Terraform Portfolio: Ronnie Baker">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#2d1b5e"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a37ef0"/><stop offset="1" stop-color="#2fbf71"/></linearGradient>
+  </defs>
+  <rect y="0" width="1200" height="350" rx="20" fill="url(#bg)"/>
+  <rect x="0" y="0" width="14" height="350" fill="#2fd5c5"/>
+  <g opacity="0.07" stroke="#fff"><path d="M0 50 H1200 M0 100 H1200 M0 150 H1200 M0 200 H1200 M0 250 H1200 M0 300 H1200"/></g>
+  <g transform="translate(62,42)">
+    <path d="M0 0 L34 20 L34 60 L0 40 Z" fill="#a37ef0"/><path d="M40 23 L74 43 L74 83 L40 63 Z" fill="#a37ef0"/>
+    <path d="M80 43 L114 23 L114 63 L80 83 Z" fill="#5c32a8"/><path d="M40 69 L74 89 L74 129 L40 109 Z" fill="#a37ef0"/>
+  </g>
+  <text x="230" y="100" font-family="Helvetica, Arial, sans-serif" font-size="62" font-weight="800" fill="#fff">Terraform <tspan fill="#2fd5c5">Portfolio</tspan></text>
+  <text x="233" y="140" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#c9e7ee">Ronnie Baker · AWS Certified Solutions Architect – Associate · infrastructure as code</text>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="700">
+    <rect x="232" y="160" width="150" height="34" rx="17" fill="#1f6f6a"/><text x="307" y="182" text-anchor="middle" fill="#fff">☁️ AWS</text>
+    <rect x="392" y="160" width="150" height="34" rx="17" fill="#3a2670"/><text x="467" y="182" text-anchor="middle" fill="#fff">🌩️ GCP</text>
+    <rect x="552" y="160" width="170" height="34" rx="17" fill="#3a2670"/><text x="637" y="182" text-anchor="middle" fill="#fff">🧩 modules</text>
+    <rect x="732" y="160" width="170" height="34" rx="17" fill="#3a2670"/><text x="817" y="182" text-anchor="middle" fill="#fff">🚀 CI/CD</text>
+  </g>
+  <path d="M70 262 C 300 222, 480 298, 680 255 S 1000 232, 1140 248" stroke="url(#flow)" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <g font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">
+    <circle cx="100" cy="256" r="17" fill="#2fbf71" stroke="#fff" stroke-width="3"/><path d="M92 256 l6 6 l10 -11" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/><text x="100" y="298">Foundations</text>
+    <circle cx="380" cy="246" r="16" fill="#a37ef0"/><text x="380" y="288">AWS platform</text>
+    <circle cx="660" cy="257" r="16" fill="#7f9fe6"/><text x="660" y="299">AWS ↔ GCP</text>
+    <circle cx="920" cy="240" r="16" fill="#3fcbd0"/><text x="920" y="282">Pipeline</text>
+    <circle cx="1130" cy="248" r="18" fill="#2fbf71" stroke="#fff" stroke-width="3"/><text x="1130" y="290">Hired</text>
+  </g>
+</svg>
