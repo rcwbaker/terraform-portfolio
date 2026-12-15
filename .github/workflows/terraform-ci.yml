@@ -1,0 +1,36 @@
+name: terraform-ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: fmt + validate (${{ matrix.dir }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        dir:
+          - foundations/01-first-vpc
+          - foundations/02-remote-state-and-network
+          - foundations/02-remote-state-and-network/bootstrap_state
+          - foundations/03-network-module
+    defaults:
+      run:
+        working-directory: ${{ matrix.dir }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: "1.10.5"
+      - name: terraform fmt
+        run: terraform fmt -check -recursive
+      - name: terraform init (no backend, no cloud credentials)
+        run: terraform init -backend=false -input=false
+      - name: terraform validate
+        run: terraform validate
