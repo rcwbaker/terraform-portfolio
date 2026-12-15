@@ -1,6 +1,7 @@
 <p align="center"><img src="assets/banner.svg" alt="Terraform Portfolio: Ronnie Baker" width="100%"></p>
 
 <p align="center">
+  <a href="https://github.com/rcwbaker/terraform-portfolio/actions/workflows/terraform-ci.yml"><img alt="terraform-ci" src="https://github.com/rcwbaker/terraform-portfolio/actions/workflows/terraform-ci.yml/badge.svg"></a>
   <img alt="AWS SAA" src="https://img.shields.io/badge/AWS%20SAA--C03-certified-ff9900?style=for-the-badge&logo=amazonwebservices&logoColor=white&labelColor=0d1b2a">
   <img alt="Terraform" src="https://img.shields.io/badge/Terraform-%E2%89%A5%201.10-7b42bc?style=for-the-badge&logo=terraform&logoColor=white&labelColor=0d1b2a">
   <img alt="Terraform Associate" src="https://img.shields.io/badge/Terraform%20Associate-in%20progress-2fd5c5?style=for-the-badge&labelColor=0d1b2a">
@@ -8,7 +9,7 @@
 
 # 🟩 Terraform Portfolio
 
-Infrastructure as code I've built, applied to real AWS accounts, verified and torn down. Every folder passes `terraform fmt` and `terraform validate`.
+Infrastructure as code I've built, applied to real AWS accounts, verified and torn down. Every folder runs through [CI](.github/workflows/terraform-ci.yml) (`terraform fmt` + `validate`) on every push.
 
 > **About me:** Ronnie Baker · AWS Certified Solutions Architect – Associate (Nov 2026) · SEIR Foundations (cloud engineering) Class 8 · focused on AWS, GCP and Terraform.
 
@@ -26,7 +27,7 @@ Infrastructure as code I've built, applied to real AWS accounts, verified and to
 |---|---|---|---|
 | 1 | [🏗️ Production-style AWS platform](flagships/01-aws-platform) | Modules, multi-AZ, ALB + ASG, RDS + Secrets Manager, CloudFront + WAF, Transit Gateway across 2 regions | 🛠️ planned |
 | 2 | [🔗 AWS ↔ GCP HA VPN](flagships/02-aws-gcp-ha-vpn) | Multi-cloud, BGP, redundant IPsec tunnels, failover test | 🛠️ planned |
-| 3 | [🚀 Terraform delivery pipeline](flagships/03-terraform-pipeline) | fmt / validate / tflint / checkov / plan on PRs, OIDC, Jira-approved applies | 🛠️ planned |
+| 3 | [🚀 Terraform delivery pipeline](flagships/03-terraform-pipeline) | fmt / validate / tflint / checkov / plan on PRs, OIDC, Jira-approved applies | 🟡 started (CI live) |
 
 ### ✅ Checklist every flagship must pass
 
@@ -45,6 +46,7 @@ Infrastructure as code I've built, applied to real AWS accounts, verified and to
 | Remote state (S3 + lockfile), state migration | [02](foundations/02-remote-state-and-network) |
 | AWS networking: multi-AZ VPC, NAT, routing | [02](foundations/02-remote-state-and-network), [03](foundations/03-network-module) |
 | Modules and zero-downtime refactors (`moved`) | [03](foundations/03-network-module) |
+| CI for infrastructure code | [workflow](.github/workflows/terraform-ci.yml) |
 
 ## ▶️ Run a project
 

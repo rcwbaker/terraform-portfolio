@@ -1,6 +1,6 @@
 # 🚀 Flagship 3 · Terraform delivery pipeline
 
-> **Status:** 🛠️ planned
+> **Status:** 🟡 started: this repo already runs `fmt` + `validate` on every push ([workflow](../../.github/workflows/terraform-ci.yml))
 
 How real teams ship Terraform: every change is checked, scanned, planned, reviewed and approved before it touches the cloud.
 
@@ -13,7 +13,7 @@ flowchart LR
 ```
 
 ## Checklist
-- [ ] `terraform fmt -check` + `validate` on every push and PR
+- [x] `terraform fmt -check` + `validate` on every push and PR
 - [ ] `tflint` (AWS ruleset)
 - [ ] `checkov` security scan, failing on high findings
 - [ ] `plan` on PRs, output posted as a PR comment
